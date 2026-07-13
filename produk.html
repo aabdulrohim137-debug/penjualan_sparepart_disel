@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diesel Part Shop - Produk</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .card-img-top{
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Diesel Part Shop
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="produk.html">Produk</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="tentang.html">Tentang</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontak.html">Kontak</a>
+                    </li>
+
+                </ul>
+
+                <div>
+                    <button class="btn btn-outline-light me-2"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDaftar">
+                        Daftar
+                    </button>
+
+                    <button class="btn btn-warning"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalMasuk">
+                        Masuk
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Produk -->
+    <div class="container mt-5" id="produk">
+
+        <h2 class="text-center mb-4">
+            Produk Unggulan
+        </h2>
+
+        <div class="row">
+
+            <!-- Produk 1 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto11.jpeg" class="card-img-top" alt="RING PISTON">
+                    <div class="card-body text-center">
+                        <h5>RING PISTON</h5>
+                        <p>Harga Rp100.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="RING PISTON"
+                                data-harga="Rp100.000"
+                                data-foto="foto11.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto22.jpeg" class="card-img-top" alt="LINER/SILINDER">
+                    <div class="card-body text-center">
+                        <h5>LINER/SILINDER</h5>
+                        <p>Harga Rp450.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="LINER/SILINDER"
+                                data-harga="Rp450.000"
+                                data-foto="foto22.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto33.jpeg" class="card-img-top" alt="POMPA INJEKSI">
+                    <div class="card-body text-center">
+                        <h5>POMPA INJEKSI</h5>
+                        <p>Harga Rp100.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="POMPA INJEKSI"
+                                data-harga="Rp100.000"
+                                data-foto="foto33.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto44.jpeg" class="card-img-top" alt="PISTON">
+                    <div class="card-body text-center">
+                        <h5>PISTON</h5>
+                        <p>Harga Rp340.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="PISTON"
+                                data-harga="Rp340.000"
+                                data-foto="foto44.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 5 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto55.jpeg" class="card-img-top" alt="INJEKTOR">
+                    <div class="card-body text-center">
+                        <h5>INJEKTOR</h5>
+                        <p>Harga Rp300.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="INJEKTOR"
+                                data-harga="Rp300.000"
+                                data-foto="foto55.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 6 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto66.jpeg" class="card-img-top" alt="CYLINDER HEAD">
+                    <div class="card-body text-center">
+                        <h5>CYLINDER HEAD</h5>
+                        <p>Harga Rp670.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="CYLINDER HEAD"
+                                data-harga="Rp670.000"
+                                data-foto="foto66.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 7 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto77.jpeg" class="card-img-top" alt="STANG SEHER">
+                    <div class="card-body text-center">
+                        <h5>STANG SEHER</h5>
+                        <p>Harga Rp200.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="STANG SEHER"
+                                data-harga="Rp200.000"
+                                data-foto="foto77.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 8 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto88.jpeg" class="card-img-top" alt="METAL MAIN">
+                    <div class="card-body text-center">
+                        <h5>METAL MAIN</h5>
+                        <p>Harga Rp90.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="METAL MAIN"
+                                data-harga="Rp90.000"
+                                data-foto="foto88.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 9 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto99.jpeg" class="card-img-top" alt="METAL CON ROD">
+                    <div class="card-body text-center">
+                        <h5>METAL CON ROD</h5>
+                        <p>Harga Rp100.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="METAL CON ROD"
+                                data-harga="Rp100.000"
+                                data-foto="foto99.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 10 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto10.jpeg" class="card-img-top" alt="CYLINDER HEAD">
+                    <div class="card-body text-center">
+                        <h5>CYLINDER HEAD</h5>
+                        <p>Harga Rp400.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="CYLINDER HEAD"
+                                data-harga="Rp400.000"
+                                data-foto="foto10.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 11 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto111.jpeg" class="card-img-top" alt="FILTER OLI">
+                    <div class="card-body text-center">
+                        <h5>FILTER OLI</h5>
+                        <p>Harga Rp50.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="FILTER OLI"
+                                data-harga="Rp50.000"
+                                data-foto="foto111.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 12 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto222.jpeg" class="card-img-top" alt="FILTER SOLAR">
+                    <div class="card-body text-center">
+                        <h5>FILTER SOLAR</h5>
+                        <p>Harga Rp40.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="FILTER SOLAR"
+                                data-harga="Rp40.000"
+                                data-foto="foto222.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 13 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto333.jpeg" class="card-img-top" alt="KATUP+ PER KATUP">
+                    <div class="card-body text-center">
+                        <h5>KATUP+ PER KATUP</h5>
+                        <p>Harga Rp150.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="KATUP+ PER KATUP"
+                                data-harga="Rp150.000"
+                                data-foto="foto333.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 14 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto444.jpeg" class="card-img-top" alt="CRANKSHAFT">
+                    <div class="card-body text-center">
+                        <h5>CRANKSHAFT</h5>
+                        <p>Harga Rp500.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="CRANKSHAFT"
+                                data-harga="Rp500.000"
+                                data-foto="foto444.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 15 -->
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="foto555.jpeg" class="card-img-top" alt="THERMOSTAT">
+                    <div class="card-body text-center">
+                        <h5>THERMOSTAT</h5>
+                        <p>Harga Rp300.000</p>
+                        <button class="btn btn-primary"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalBeli"
+                                data-nama="THERMOSTAT"
+                                data-harga="Rp300.000"
+                                data-foto="foto555.jpeg">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p>© 2026 Diesel Part Shop</p>
+    </footer>
+
+    <!-- Modal Daftar -->
+    <div class="modal fade" id="modalDaftar" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Daftar Akun</h5>
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label">Nama Lengkap</label>
+                            <input type="text"
+                                   class="form-control"
+                                   placeholder="Masukkan nama">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Masukkan email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password"
+                                   class="form-control"
+                                   placeholder="Masukkan password">
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            Daftar
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Masuk -->
+    <div class="modal fade" id="modalMasuk" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Masuk</h5>
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Masukkan email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password"
+                                   class="form-control"
+                                   placeholder="Masukkan password">
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-success w-100">
+                            Masuk
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Beli -->
+    <div class="modal fade" id="modalBeli" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Pembelian Produk</h5>
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="text-center mb-3">
+                        <img id="gambarProduk"
+                             src=""
+                             class="img-fluid rounded"
+                             style="height:220px;">
+                    </div>
+
+                    <h4 id="namaProduk" class="text-center"></h4>
+
+                    <h5 id="hargaProduk"
+                        class="text-center text-danger mb-3"></h5>
+
+                    <div class="mb-3">
+                        <label class="form-label">Nama Pembeli</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Jumlah</label>
+                        <input type="number" class="form-control" value="1">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Alamat</label>
+                        <textarea class="form-control"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Batal
+                    </button>
+
+                    <button class="btn btn-success">
+                        Beli Sekarang
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        const modalBeli = document.getElementById('modalBeli');
+
+        modalBeli.addEventListener('show.bs.modal', function (event) {
+
+            const tombol = event.relatedTarget;
+
+            const nama = tombol.getAttribute('data-nama');
+            const harga = tombol.getAttribute('data-harga');
+            const foto = tombol.getAttribute('data-foto');
+
+            document.getElementById('namaProduk').innerText = nama;
+            document.getElementById('hargaProduk').innerText = harga;
+            document.getElementById('gambarProduk').src = foto;
+
+        });
+
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
